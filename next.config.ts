@@ -5,8 +5,7 @@ const nextConfig: NextConfig = {
   images: {
     unoptimized: true,
   },
-  // If your GitHub repository is named "portfolio", uncomment the line below:
-  // basePath: "/portfolio",
+  basePath: "/portfolio",
 };
 
 export default nextConfig;

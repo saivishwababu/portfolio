@@ -56,7 +56,7 @@ export const personalInfo = {
   github: "https://github.com/saivishwababu",
   linkedin: "https://linkedin.com/in/saivishwababu",
   location: "Saarbrücken, Germany",
-  cvPath: "/Sai_Vishwa_Babu_CV.pdf",
+  cvPath: "Sai_Vishwa_Babu_CV.pdf",
   about: "Sai is a Data Science and AI Master’s student at Saarland University with a background in Artificial Intelligence and Data Science. He has experience building end-to-end AI solutions including OCR pipelines, local RAG systems, and computer vision models. His interests include computer vision, trustworthy AI, applied machine learning, LLM systems, and robust real-world AI applications."
 };
 
